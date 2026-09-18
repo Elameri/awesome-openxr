@@ -75,4 +75,6 @@
 *  [awesome-webxr](https://github.com/msub2/awesome-webxr) - Curated list of WebXR links and resources.
 *  [awesome-opengl](https://github.com/eug/awesome-opengl) - Curated list of awesome OpenGL libraries, debuggers and resources.
 *  [awesome-vulkan](https://github.com/vinjn/awesome-vulkan) - Curated list of awesome Vulkan libraries, debuggers and resources.
+*  [awesome-vr](https://github.com/danielcamposramos/awesome-vr) - Curated list of virtual reality headsets, open runtimes, standards and history.
+*  [awesome-ar](https://github.com/danielcamposramos/awesome-ar) - Curated list of augmented reality optics, tracking, SDKs and standards.
 
