@@ -60,6 +60,7 @@
 - [LOVR - Lua Virtual Reality Framework](https://github.com/bjornbytes/lovr)
 - [LWJGL - Java library that enables cross-platform access to popular native graphics development APIs](https://github.com/LWJGL/lwjgl3)
 - [Open Brush - A free fork of Tilt Brush, a room-scale 3D-painting virtual-reality application](https://github.com/icosa-foundation/open-brush)
+- [Port0r HeadlessXR - Headless, scriptable OpenXR 1.1 runtime for testing VR apps in CI, with Quest 3/3S/2 and Steam Frame profiles](https://github.com/jacquesdupontd/port0r-headlessxr)
 
 
 ## Communities
