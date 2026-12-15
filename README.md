@@ -60,6 +60,7 @@
 - [LOVR - Lua Virtual Reality Framework](https://github.com/bjornbytes/lovr)
 - [LWJGL - Java library that enables cross-platform access to popular native graphics development APIs](https://github.com/LWJGL/lwjgl3)
 - [Open Brush - A free fork of Tilt Brush, a room-scale 3D-painting virtual-reality application](https://github.com/icosa-foundation/open-brush)
+- [PuppetXR](https://github.com/FlexW/puppetxr) - OpenXR runtime that simulates a Meta Quest headset, so OpenXR apps can be run and tested on Linux, Windows and macOS without a headset, by hand or from scripts and CI.
 
 
 ## Communities
